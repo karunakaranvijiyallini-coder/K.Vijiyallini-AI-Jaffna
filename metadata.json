@@ -1,0 +1,6 @@
+{
+  "name": "Vaddu Care Private Clinic",
+  "description": "Quality healthcare with care and trust in Vaddukkoddai, Jaffna. View doctor schedules, clinic hours, and book appointments easily on any device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

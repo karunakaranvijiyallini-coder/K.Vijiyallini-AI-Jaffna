@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HOME</title>
+    <link href="css\bootstrap.min.css" rel="stylesheet"  >
+	<link href="style.css" rel="stylesheet"  >
+  </head>
+  <body>
+   <header class="text-white text-center p-4">
+   
+        <nav class="navbar navbar-expand-lg navbar-dark">
+	  <div class="container-fluid ">
+	 
+		 <a class="navbar-brand fw-bold text-white" href="index.html">
+                    <img src="logo.png" width="100" height="100"
+                         alt="Vaddu Care Clinic Logo">
+                    Vaddu Care Private Clinic
+                </a>
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+		  <span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse" id="menu">
+		  <ul class="navbar-nav ms-auto ">
+			<li class="nav-item">
+			  <a class="nav-link active fw-bold" aria-current="page" href="index.html">Home</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link fw-bold" href="doctors.html">Doctors</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link fw-bold" href="appointment.html">Appointment</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link fw-bold" href="#Contactus">Contactus</a>
+			</li>
+		  </ul>
+		</div>
+	  </div>
+	</nav>	
+	</header>
+	<main class="container mt-4" >
+		<section class="text-left p-4">
+			<h6>Private Clinic-Vaddukkoddai</h6>
+			<h1>Quality healthcare with care & trust</h1>
+			<p>vaddu Care Private Clinic convenient Consultation & appointment services for patients and familes</p>
+			<a href="appointment.html"
+			 class="btn btn-primary btn-lg me-2">Book Appointment</a>
+			 <a href="doctors.html"
+			 class="btn btn-outline-primary btn-lg ">View Doctors</a>
+			</section>
+			 
+			 <section class="fw-bold mt-4">
+				<h2>Clinic status</h2>
+				<p id="clinicStatus" class="status" aria-live="polite"></p>
+				<p>Opening hours:8.00AM-8.00PM</p>
+			</section>
+			
+			<section class="row text-center fw-bold mt-4 ">
+				<div class="section-heading">
+					<h2>Our Services</h2>
+					<h4>Healthcare services</h4>
+				</div>
+					
+				<div class="col-md-4">
+						<div class="service-box">
+							<img src="image1.png" height="50px" width="50px" alt="image1">
+							<h4>General Consultation</h4>
+							<p>Professional consultation for common health concerns & routine medical needs</p>
+						</div>	
+				</div>	
+				
+				<div class="col-md-4">
+						<div class="service-box">
+							<img src="image2.png" height="50px" width="50px" alt="image2">
+							<h4>Pharmacy support</h4>
+							<p>Prescription and medicine guidance according to the doctor's instructions</p>
+						</div>	
+				</div>
+					<div class="col-md-4">
+						<div class="service-box">
+							<img src="image3.png" height="50px" width="50px" alt="image3">
+							<h4>Health check-up</h4>
+							<p>Basic health assessment and follow-up appointment for patients</p>
+						</div>
+					</div>
+			</section>
+						<section class="text-center mt-4">
+							<b><h2>Opening Hours </h2>
+							<p>Monday-Friday:8.00AM-8.00PM<br>
+								Saturday:8.00AM-8.00PM<br>
+								Sunday:8.00AM-8.00PM</p></b>
+						</section>
+						<section class="text-center mt-4">
+							<b><h2>Why Choose Us?</h2>
+							<p>Convenient appointment booking <br>
+							Experienced medical professionals <br>
+							Patient-Friendly Service<br>
+							Clear consultation Schelules</p></b>
+						</section>
+					</main>
+			<footer class="clinic-footer" id="Contactus">
+				<div class="footer-continer">
+					<div class="footer-section">
+                <h3 style="color: rgb(15, 240, 236);">
+						Contact Details</h3>
+						<p>Address:New Road,Vaddu-west, Vaddukkoddai,Jaffna<br>
+						Phone:+94 77 123 4567<br>
+						Email:Vaddu@clinic.com</p>
+					</div>
+					<div class="footer-bottom">
+						&copy;Vaddu Care Clinic </br>
+						Quality heaalth with care and trust
+					</div>
+				</div>
+			</footer>
+    <script src="js\bootstrap.bundle.min.js" ></script>
+	<script>
+	function checkClinicStatus() {
+	let hour= new Date().getHours();
+	let status=document.getElementById("clinicStatus");
+	  if (status) {
+	if(hour>=8 && hour<20)
+	{
+	status.innerHTML="Open Now";
+	status.style.color="Green";
+	}
+	else{
+	status.innerHTML="Closed";
+	status.style.color="red";
+	}
+	
+	}
+	}
+	
+	
+	
+	checkClinicStatus();
+	</script>
+	
+	
+  </body>
+</html>

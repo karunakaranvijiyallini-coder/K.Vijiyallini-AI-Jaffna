@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-clinic-blue: #0D83D1;
+  --color-clinic-blue-dark: #064a7a;
+  --color-clinic-teal: #11B5A8;
+  --color-clinic-teal-dark: #0b7a72;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background:
+      radial-gradient(circle at 8% 12%, rgba(14, 165, 233, 0.14) 0%, transparent 42%),
+      radial-gradient(circle at 92% 18%, rgba(20, 184, 166, 0.16) 0%, transparent 40%),
+      radial-gradient(circle at 82% 84%, rgba(244, 63, 94, 0.08) 0%, transparent 38%),
+      linear-gradient(180deg, #eff8ff 0%, #f4fbfa 48%, #eef6ff 100%);
+    background-attachment: fixed;
+    color: #0f172a;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100dvh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.clinic-gradient {
+  background: linear-gradient(105deg, #064e85 0%, #097299 48%, #097e74 100%);
+}
+
+.clinic-hero-overlay {
+  background: linear-gradient(
+    100deg,
+    rgba(6, 46, 82, 0.88) 0%,
+    rgba(7, 82, 110, 0.72) 52%,
+    rgba(9, 102, 95, 0.42) 100%
+  );
+}
+
+.clinic-card-blue {
+  background: linear-gradient(135deg, #064e85 0%, #0b6ea6 100%);
+}
+
+.clinic-card-teal {
+  background: linear-gradient(135deg, #086e66 0%, #0e8e84 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

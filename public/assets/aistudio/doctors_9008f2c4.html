@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Doctors</title>
+    <link href="css\bootstrap.min.css" rel="stylesheet"  >
+	<link href="style.css" rel="stylesheet"  >
+  </head>
+  <body>
+   <header class="text-white text-center p-4">
+   
+        <nav class="navbar navbar-expand-lg navbar-dark">
+	  <div class="container-fluid ">
+	 
+		 <a class="navbar-brand fw-bold text-white" href="index.html">
+                    <img src="logo.png" width="100" height="100"
+                         alt="Vaddu Care Clinic Logo">
+                    Vaddu Care Private Clinic
+                </a>
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+		  <span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse" id="menu">
+		  <ul class="navbar-nav ms-auto">
+			<li class="nav-item">
+			  <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link" href="doctors.html">Doctors</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link" href="appointment.html">Appointment</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link" href="#Contactus">Contactus</a>
+			</li>
+		  </ul>
+		</div>
+	  </div>
+	</nav>	
+	</header>
+	
+	<main>
+		<section class="text-center ">
+			<div class="container">
+				<h1>Our Doctors</h1>
+				<p><b>View consultation schedules and doctor information.</b></p>
+			</div>
+		</section>
+
+		<section class="text-center py-5">
+			<div class="container">
+			<div class="section-heading text-primary ">
+				<h3>Doctor Schedule</h>
+				<h2>Weekly consultation schedule</h2>
+			</div>
+
+			<div class="table-responsive fw-bold">
+				<table class="table table-bordered table-hover align-middle">
+					<thead class="table-primary ">
+						<tr >
+						  <th>Doctor</th>
+						  <th>Specialty</th>
+						  <th>Days</th>
+						  <th>Time</th>
+						  <th>Consultation Fee</th>
+						</tr>
+					</thead>
+					  <tbody>
+						<tr>
+						  <td>Dr. Arun Kumar</td>
+						  <td>General Medicine</td>
+						  <td>Mon, Wed, Fri</td>
+						  <td>8:00 AM – 12:00 PM</td>
+						  <td>Rs. 2,500</td>
+						</tr>
+						<tr>
+							  <td>Dr. Meena Sivalingam</td>
+							  <td>Paediatrics</td>
+							  <td>Tue, Thu, Sat</td>
+							  <td>2:00 PM – 6:00 PM</td>
+							  <td>Rs. 3,000</td>
+						</tr>
+						<tr>
+							<td>Dr. Rajeepan Gopinath</td>
+							<td>Obstetrics & Gynecology)</td>
+							<td>Wed, Thu, Sun</td>
+							<td>10:00 AM – 1:00 PM</td>
+							<td>Rs. 5,000.00</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+	    </section>
+
+		<section class="doctor-section" id="doctors py-5">
+		
+			<div class="container">
+
+				<div class="row justify-content-center g-4">
+
+              
+
+                    <div class="col-md-4 mb-4">
+						<div class="doctor-card">
+
+                        <img
+                            src="doctor1.jpg"
+                            alt="Dr. Arun Kumar">
+
+                        <div class="doctor-info" id="info1">
+                            Dr. Arun Kumar<br>
+                            General Medicine
+                        </div>
+			<button class="btn btn-outline-primary" onclick="showDetails('doctor1')">
+                  ↗ Show/Hide
+             </button>
+			 
+			<div id="doctor1" class="doctor-details">
+              <p><b>Available:</b> Monday, Wednesday, Friday</p>
+              <p><b>Time:</b> 8:00 AM – 12:00 PM</p>
+              <p><b>Fee:</b> Rs. 2,500</p>
+            </div>
+			
+                 </div>
+                </div>
+
+
+              
+                  <div class="col-md-4 mb-4">
+
+                    <div class="doctor-card">
+
+                        <img
+                            src="doctor2.jpg"
+                            alt="Dr. Meena Sivalingam">
+
+                        <div class="doctor-info" id="info2">
+                            Dr. Meena Sivalingam<br>
+                            Paediatrics
+                        </div>
+
+                        <button class="btn btn-outline-primary" onclick="showDetails('doctor2')">
+              ↗ Show/Hide
+            </button>
+  <div id="doctor2" class="doctor-details">
+              <p><b>Available:</b> Wednesday, Thursday, Saturday</p>
+              <p><b>Time:</b> 2:00 PM – 6:00 PM</p>
+              <p><b>Fee:</b> Rs. 3,000</p>
+            </div>
+                    </div>
+                </div>
+ 
+
+                  <div class="col-md-4 mb-4">
+
+                    <div class="doctor-card">
+
+                        <img
+                            src="doctor3.jpg"
+                            alt="Dr. Rajeepan Gopinath">
+
+                        <div class="doctor-info" id="info3">
+                            Dr. Rajeepan Gopinath<br>
+                            Obstetrics & Gynecology
+                        </div>
+
+                        <button class="btn btn-outline-primary" onclick="showDetails('doctor3')">
+              ↗ Show/Hide
+            </button>
+  <div id="doctor3" class="doctor-details">
+              <p><b>Available:</b> Wed, Thursday, Friday</p>
+              <p><b>Time:</b> 10:00 AM – 1:00 PM</p>
+              <p><b>Fee:</b> Rs. 5,000.00</p>
+            </div>
+                    </div>
+                </div>
+<br><br>
+	
+	<footer class="clinic-footer" id="Contactus">
+				<div class="footer-continer">
+					<div class="footer-section">
+                <h3 style="color: rgb(15, 240, 236);">
+						Contact Details</h3>
+						<p>Address:New Road,Vaddu-west, Vaddukkoddai,Jaffna<br>
+						Phone:+94 77 123 4567<br>
+						Email:Vaddu@clinic.com</p>
+					</div>
+					<div class="footer-bottom">
+						&copy;Vaddu Care Clinic </br>
+						Quality heaalth with care and trust
+					</div>
+				</div>
+			</footer>
+    <script src="js\bootstrap.bundle.min.js" ></script>
+	<script>
+	function showDetails(id){
+  let details=document.getElementById(id);
+  if(details.style.display==="block"){details.style.display="none";}
+  else{details.style.display="block";}
+}
+</script>
+</body>
+</html>
